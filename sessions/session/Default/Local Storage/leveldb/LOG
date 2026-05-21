@@ -1,0 +1,6 @@
+2026/05/19-11:36:57.781 221c Reusing MANIFEST D:\Jobs\laragon\www\ecommerce-app\wa-service\sessions\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/19-11:36:57.831 221c Recovering log #4
+2026/05/19-11:36:57.841 221c Reusing old log D:\Jobs\laragon\www\ecommerce-app\wa-service\sessions\session\Default\Local Storage\leveldb/000004.log 
+2026/05/19-11:52:28.278 221c Level-0 table #8: started
+2026/05/19-11:52:28.413 221c Level-0 table #8: 17257 bytes OK
+2026/05/19-11:52:28.460 221c Delete type=0 #4

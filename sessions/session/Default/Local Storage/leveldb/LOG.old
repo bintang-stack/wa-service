@@ -1,0 +1,5 @@
+2026/03/24-15:41:27.234 27a0 Creating DB D:\Jobs\laragon\www\ecommerce-app\wa-service\sessions\session\Default\Local Storage\leveldb since it was missing.
+2026/03/24-15:41:28.235 27a0 Reusing MANIFEST D:\Jobs\laragon\www\ecommerce-app\wa-service\sessions\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/24-18:52:48.475 27a0 Level-0 table #5: started
+2026/03/24-18:52:48.668 27a0 Level-0 table #5: 16050 bytes OK
+2026/03/24-18:52:48.730 27a0 Delete type=0 #3

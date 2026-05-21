@@ -1,0 +1,23 @@
+2026/03/24-15:41:30.664 5018 Creating DB D:\Jobs\laragon\www\ecommerce-app\wa-service\sessions\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/03/24-15:41:31.014 5018 Reusing MANIFEST D:\Jobs\laragon\www\ecommerce-app\wa-service\sessions\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/24-15:42:28.035 5018 Level-0 table #5: started
+2026/03/24-15:42:28.139 5018 Level-0 table #5: 1003917 bytes OK
+2026/03/24-15:42:28.155 5018 Delete type=0 #3
+2026/03/24-15:42:42.428 3a38 Level-0 table #7: started
+2026/03/24-15:42:42.488 3a38 Level-0 table #7: 1089785 bytes OK
+2026/03/24-15:42:42.509 3a38 Delete type=0 #4
+2026/03/24-15:42:59.500 3334 Compacting 1@1 + 1@2 files
+2026/03/24-15:42:59.750 3334 Generated table #8@1: 27580 keys, 945362 bytes
+2026/03/24-15:42:59.750 3334 Compacted 1@1 + 1@2 files => 945362 bytes
+2026/03/24-15:42:59.769 3334 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/24-15:42:59.770 3334 Delete type=2 #5
+2026/03/24-15:42:59.771 3334 Delete type=2 #7
+2026/03/24-19:06:41.228 5018 Level-0 table #10: started
+2026/03/24-19:06:41.696 5018 Level-0 table #10: 1064154 bytes OK
+2026/03/24-19:06:41.772 5018 Delete type=0 #6
+2026/03/24-19:07:24.559 5018 Compacting 1@1 + 1@2 files
+2026/03/24-19:07:25.121 5018 Generated table #11@1: 37054 keys, 1270689 bytes
+2026/03/24-19:07:25.121 5018 Compacted 1@1 + 1@2 files => 1270689 bytes
+2026/03/24-19:07:25.152 5018 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/24-19:07:25.157 5018 Delete type=2 #8
+2026/03/24-19:07:25.158 5018 Delete type=2 #10
